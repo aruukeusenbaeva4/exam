@@ -1,0 +1,23 @@
+package kg.geeks.game.players;
+
+import java.util.Random;
+
+public abstract class Hero extends GameEntity {
+    private SuperAbility ability;
+
+    public Hero(String name, int health, int damage, SuperAbility ability) {
+        super(name, health, damage);
+        this.ability = ability;
+    }
+
+    public SuperAbility getAbility() {
+        return ability;
+    }
+
+    public void attack(Boss boss) {
+        boss.setHealth(boss.getHealth() - this.getDamage());
+    }
+
+    public abstract void applySuperPower(Boss boss, Hero[] heroes);
+
+}
