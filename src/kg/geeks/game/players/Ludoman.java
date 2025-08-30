@@ -25,7 +25,7 @@ public class Ludoman extends Hero {
                     + " points!" + "Dice 1->  " + dice_1 + " Dice 2->  "  + dice_1 +"\uD83C\uDF40");
         }if(dice_1 != dice_2){
             heroes[randomIndex].setHealth(heroes[randomIndex].getHealth() - friendly_fire);
-            System.out.println("☄\uFE0FDice King unfortunately attacking " + heroes[randomIndex].getName() +" from his command for "+ friendly_fire + " points!☄\uFE0F");
+            System.out.println("☄\uFE0FDice King unfortunately attacking " + heroes[randomIndex].getName() +" from his team for "+ friendly_fire + " points!☄\uFE0F");
             System.out.println("Dice 1->" + dice_1 + " Dice 2-> " + dice_2);
         }
 
